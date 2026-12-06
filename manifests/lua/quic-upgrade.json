@@ -8,6 +8,6 @@
   "dependencies": [],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/quic-upgrade.lua",
-    "sha256": "3442b4a6a2cf17231750ea679a46f3f555a664f53b8fbf7d1b4cfb9b6d23c6b1"
+    "sha256": "e91df8c8d7b8c66042c7bde083445c5806c7a8f4cdd80c462cccbec431220797"
   }
 }
