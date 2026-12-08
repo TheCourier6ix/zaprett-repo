@@ -8,6 +8,6 @@
   "dependencies": [],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/zapret-lib.lua",
-    "sha256": "e332ef8c1af04e6c0984043ca2f3cbd86180d3ddc307fbe67b522d5a250d55f6"
+    "sha256": "6bf528fef1f0fc3c65e189216fc8a06bb873f6e25d1c29d2bfa4695a09b73440"
   }
 }
