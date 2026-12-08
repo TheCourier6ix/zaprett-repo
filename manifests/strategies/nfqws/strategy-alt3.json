@@ -6,10 +6,10 @@
   "author": "flowseal",
   "description": "Стратегия alt3 из репозитория zapret для Windows",
   "dependencies": [
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json"
+    "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json"
   ],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws/strategy-alt3.txt",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/strategies/nfqws/strategy-alt3.txt",
     "sha256": "49ad99e7b52bdf56310fe7b1e21e38b1203f8f896a9414d48d336b2978b68e77"
   }
 }

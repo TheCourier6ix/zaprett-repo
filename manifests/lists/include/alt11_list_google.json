@@ -7,7 +7,7 @@
   "description": "Данные для переноса ALT11 в nfqws2",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lists/include/alt11_list_google.txt",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/lists/include/alt11_list_google.txt",
     "sha256": "a21df8b813593e5cb4f5fd95ca2a34a05fc44ab7dde19735e859e96ad5780301"
   }
 }

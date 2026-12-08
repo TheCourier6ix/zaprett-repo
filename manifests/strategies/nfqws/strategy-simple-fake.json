@@ -6,11 +6,11 @@
   "author": "flowseal",
   "description": "Стратегия simple-fake из репозитория zapret для Windows",
   "dependencies": [
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/tls_clienthello_www_google_com.json"
+    "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
+    "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/manifests/bin/tls_clienthello_www_google_com.json"
   ],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws/strategy-simple-fake.txt",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/strategies/nfqws/strategy-simple-fake.txt",
     "sha256": "3872f35c23aacfa5b530d1d18f975c9569212ea3497a7096de0c0971e4affcd2"
   }
 }

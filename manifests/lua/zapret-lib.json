@@ -7,7 +7,7 @@
   "description": "Lua-библиотека nfqws2: базовые функции. Должна загружаться первой",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/zapret-lib.lua",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/lua/zapret-lib.lua",
     "sha256": "6bf528fef1f0fc3c65e189216fc8a06bb873f6e25d1c29d2bfa4695a09b73440"
   }
 }

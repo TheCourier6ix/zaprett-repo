@@ -6,10 +6,10 @@
   "author": "bol-van",
   "description": "Lua-библиотека nfqws2: обфускация (wgobfs, ippxor, udp2icmp, synhide)",
   "dependencies": [
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json"
+    "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json"
   ],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/zapret-obfs.lua",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/lua/zapret-obfs.lua",
     "sha256": "e9581bfbca846630ada78193641d834e25abc11337ba85467d642c2d8c6fa47f"
   }
 }

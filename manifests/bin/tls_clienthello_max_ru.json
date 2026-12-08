@@ -7,7 +7,7 @@
   "description": "Binary artifact: tls_clienthello_max_ru",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/tls_clienthello_max_ru.bin",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/bin/tls_clienthello_max_ru.bin",
     "sha256": "e4a94cec50b3c048eb988a513ee28191e4d7544dd5f98a9bf94f37ee02d2568e"
   }
 }

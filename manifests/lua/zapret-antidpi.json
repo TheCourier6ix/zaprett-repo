@@ -6,10 +6,10 @@
   "author": "bol-van",
   "description": "Lua-библиотека nfqws2: функции десинка (fake, multisplit, multidisorder, fakedsplit, oob и др.)",
   "dependencies": [
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json"
+    "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json"
   ],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/zapret-antidpi.lua",
+    "url": "https://raw.githubusercontent.com/TheCourier6ix/zaprett-repo/refs/heads/main/files/lua/zapret-antidpi.lua",
     "sha256": "6d1fa9168e5de1682fef91fd174f68b58c50f6739ef00f42ca7db2b940b6246d"
   }
 }
